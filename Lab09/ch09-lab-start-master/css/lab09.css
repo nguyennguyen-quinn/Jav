@@ -79,6 +79,9 @@
     width:30%;
     display:inline;
     line-height:60px;
+    opacity:0;
+    transform:translateX(-20px);
+    transition: opacity .35s ease, transform .35s ease;
 }
 
 /* styles for form example */

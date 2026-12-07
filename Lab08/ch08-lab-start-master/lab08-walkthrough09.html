@@ -1,39 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
-   <meta charset="utf-8">
-   <title>Lab 8</title>
-   <link rel="stylesheet" type="text/css" href="css/lab08.css" />
-   <script type="text/javascript" language="javascript" src="js/lab08-walkthrough09.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lab 8 - Exercise 8.9</title>
+    <link rel="stylesheet" href="css/lab08.css">
+    <script src="js/lab08-walkthrough09.js" defer></script>
 </head>
 <body>
-<header>
-  <h1>More Function Fun</h1>
-</header>
+    <main class="box exercise-89">
+        <h1>Exercise 8.9: Functions as Objects</h1>
+        <p>Nhập giá và số lượng để xem tiền thuế cùng tổng thanh toán được cập nhật tự động.</p>
 
-<table class="cart">
-   <tr class="normal">
-      <th>Price</th>
-      <td>$15.00</td>                  
-   </tr> 
-   <tr class="normal">
-      <th>Quantity</th>
-      <td>2</td>
-   </tr>  
-   <tr class="normal">
-      <th>Tax</th>
-      <td>$1.50</td>
-   </tr>
-   <tr class="total">
-      <th>Total</th>
-      <td>
-      <script>
+        <form id="calculator" novalidate>
+            <div class="exercise-89__field">
+                <label for="price">Giá sản phẩm ($)</label>
+                <input id="price" name="price" type="number" min="0" step="0.01" value="15" required>
+            </div>
+            <div class="exercise-89__field">
+                <label for="quantity">Số lượng</label>
+                <input id="quantity" name="quantity" type="number" min="1" step="1" value="2" required>
+            </div>
+            <label class="exercise-89__tax-option" for="isCanadian">
+                <input id="isCanadian" name="isCanadian" type="checkbox" checked>
+                Áp dụng thuế khách hàng Canada (5%)
+            </label>
+        </form>
 
-      </script>   
-      </td>
-   </tr>
-</table>
+        <p id="validation-message" class="exercise-89__message" role="alert"></p>
 
-
+        <section class="exercise-89__summary" aria-live="polite" aria-atomic="true">
+            <h2>Chi tiết tính tiền</h2>
+            <dl>
+                <dt>Tạm tính (giá × số lượng)</dt>
+                <dd id="subtotal"></dd>
+                <dt>Thuế suất</dt>
+                <dd id="tax-rate"></dd>
+                <dt>Công thức tính thuế</dt>
+                <dd id="tax-formula"></dd>
+                <dt>Tiền thuế</dt>
+                <dd id="tax"></dd>
+                <dt>Tổng thanh toán</dt>
+                <dd id="total"></dd>
+            </dl>
+        </section>
+    </main>
 </body>
 </html>

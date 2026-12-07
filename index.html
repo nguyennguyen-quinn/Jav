@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio các bài thực hành JavaScript của Nguyễn Thị Kim Nguyên, lớp PTUDTMDT.">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Nguyễn Thị Kim Nguyên | JavaScript Labs</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Điều hướng chính">
+      <a class="brand" href="#home" aria-label="JavaScript Labs, về đầu trang">
+        <span class="brand-mark" aria-hidden="true">JS</span>
+        <span>JavaScript Labs</span>
+      </a>
+      <div class="nav-links">
+        <a href="#labs">Bài thực hành</a>
+        <a href="#reflection">Tự đánh giá</a>
+        <a class="nav-github" href="https://github.com/nguyennguyen-quinn" target="_blank" rel="noopener noreferrer">
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> HỒ SƠ HỌC TẬP · JAVASCRIPT</p>
+        <h1 id="hero-title">Xin chào, mình là <span>Nguyễn Thị Kim Nguyên</span></h1>
+        <p class="hero-description">
+          Đây là hành trình thực hành JavaScript của mình — từ những nền tảng đầu tiên
+          đến cách tạo nên trải nghiệm web tương tác và gần gũi hơn.
+        </p>
+        <a class="button button-primary" href="#labs">Khám phá các bài Lab <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <aside class="profile-card" aria-label="Thông tin sinh viên">
+        <div class="avatar-wrap">
+          <div class="avatar-backdrop" aria-hidden="true"></div>
+          <img
+            class="avatar"
+            src="./images/avt1.png"
+            alt="Ảnh đại diện của Nguyễn Thị Kim Nguyên"
+            width="144"
+            height="144"
+            loading="eager"
+          >
+          <span class="avatar-sparkle sparkle-one" aria-hidden="true">✦</span>
+          <span class="avatar-sparkle sparkle-two" aria-hidden="true">✳</span>
+        </div>
+        <p class="profile-label">SINH VIÊN</p>
+        <h2>Nguyễn Thị Kim Nguyên</h2>
+        <dl class="profile-details">
+          <div>
+            <dt>MSSV</dt>
+            <dd>89252020056</dd>
+          </div>
+          <div>
+            <dt>Lớp học phần</dt>
+            <dd>PTUDTMDT</dd>
+          </div>
+        </dl>
+        <a class="profile-link" href="https://github.com/nguyennguyen-quinn" target="_blank" rel="noopener noreferrer">
+          <span class="github-mark" aria-hidden="true">GH</span>
+          github.com/nguyennguyen-quinn
+          <span aria-hidden="true">↗</span>
+        </a>
+      </aside>
+      <span class="hero-decoration decoration-one" aria-hidden="true"></span>
+      <span class="hero-decoration decoration-two" aria-hidden="true"></span>
+    </section>
+
+    <section class="intro-section" aria-labelledby="intro-title">
+      <div class="container intro-content">
+        <div class="section-kicker"><span>01</span> MỤC TIÊU</div>
+        <div>
+          <h2 id="intro-title">Từ nền tảng JavaScript đến trải nghiệm mua sắm tương tác</h2>
+          <p>
+            Ba bài thực hành giúp mình làm quen với ngôn ngữ JavaScript, thao tác trên DOM
+            và sử dụng jQuery. Đây là những kỹ năng quan trọng để website thương mại điện tử
+            phản hồi linh hoạt hơn: kiểm tra thông tin khách hàng, cập nhật giỏ hàng và hỗ trợ
+            người mua trong từng bước trải nghiệm.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="labs-section container" id="labs" aria-labelledby="labs-title">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker"><span>02</span> HÀNH TRÌNH THỰC HÀNH</div>
+          <h2 id="labs-title">Ba chặng, thêm nhiều kỹ năng</h2>
+        </div>
+        <p>Mỗi Lab mở rộng cách mình đưa JavaScript vào một trang web thực tế.</p>
+      </div>
+
+      <div class="lab-grid">
+        <article class="lab-card lab-card-one">
+          <div class="card-topline">
+            <span class="lab-number">08</span>
+            <span class="lab-tag">NỀN TẢNG</span>
+          </div>
+          <h3>JavaScript 1</h3>
+          <p class="lab-subtitle">Language Foundations</p>
+          <p class="lab-description">
+            Làm quen với cú pháp JavaScript, biến và hàm; thực hành String, Date, Array,
+            Object, đồng thời dùng Console để quan sát và kiểm tra chương trình.
+          </p>
+          <div class="skill-chips" aria-label="Nội dung chính">
+            <span>Cú pháp &amp; hàm</span><span>Kiểu dữ liệu</span><span>Console</span>
+          </div>
+          <a class="card-link" href="./Lab08/ch08-lab-start-master/exercise.html">
+            Mở Lab 08 <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <article class="lab-card lab-card-two">
+          <div class="card-topline">
+            <span class="lab-number">09</span>
+            <span class="lab-tag">TƯƠNG TÁC</span>
+          </div>
+          <h3>JavaScript 2</h3>
+          <p class="lab-subtitle">DOM and Events</p>
+          <p class="lab-description">
+            Tìm và cập nhật phần tử DOM, thay đổi nội dung hoặc CSS theo thao tác,
+            lắng nghe sự kiện như click, mouseover và kiểm tra dữ liệu biểu mẫu.
+          </p>
+          <div class="skill-chips" aria-label="Nội dung chính">
+            <span>DOM</span><span>Events</span><span>Form</span>
+          </div>
+          <a class="card-link" href="./Lab09/ch09-lab-start-master/lab09-walkthrough01.html">
+            Mở Lab 09 <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <article class="lab-card lab-card-three">
+          <div class="card-topline">
+            <span class="lab-number">10</span>
+            <span class="lab-tag">MỞ RỘNG</span>
+          </div>
+          <h3>JavaScript 3</h3>
+          <p class="lab-subtitle">jQuery</p>
+          <p class="lab-description">
+            Dùng jQuery Selectors và Events để thao tác DOM ngắn gọn, tạo Animation
+            và gửi GET Requests, đồng thời tìm hiểu đối tượng phản hồi jqXHR.
+          </p>
+          <div class="skill-chips" aria-label="Nội dung chính">
+            <span>jQuery</span><span>Animation</span><span>jqXHR</span>
+          </div>
+          <a class="card-link" href="./Lab10/index.html">
+            Mở Lab 10 <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="reflection-section" id="reflection" aria-labelledby="reflection-title">
+      <div class="container reflection-layout">
+        <div class="reflection-heading">
+          <div class="section-kicker"><span>03</span> NHÌN LẠI</div>
+          <h2 id="reflection-title">Điều mình mang theo sau ba bài Lab</h2>
+          <span class="reflection-quote-mark" aria-hidden="true">“</span>
+        </div>
+        <div class="reflection-copy">
+          <p>
+            Trong ba bài Lab, em tâm đắc nhất với việc dùng JavaScript và DOM để trang web phản hồi theo thao tác của người dùng. Lab 09 thử thách em nhất vì phải chọn đúng phần tử, xử lý sự kiện và kiểm tra biểu mẫu. Lab 08 giúp em nắm cú pháp, hàm và kiểu dữ liệu; Lab 10 cho em thấy jQuery hỗ trợ thao tác DOM và hiệu ứng thuận tiện. Em có thể áp dụng kiến thức này để xác thực form đăng ký, cập nhật giỏ hàng tức thì hoặc tạo hiệu ứng khi xem sản phẩm. Qua đó, em hiểu JavaScript vừa làm website sinh động vừa giúp trải nghiệm mua sắm dễ dàng, nhất quán hơn.
+          </p>
+          <div class="reflection-signoff"><span></span> Nguyễn Thị Kim Nguyên</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">JS</span>
+        <span>JavaScript Labs</span>
+      </a>
+      <p>Được thực hiện với sự tò mò và một chút JavaScript.</p>
+      <a href="https://github.com/nguyennguyen-quinn" target="_blank" rel="noopener noreferrer">
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>

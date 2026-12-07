@@ -9,4 +9,16 @@ function outputBox(num) {
    return box;
 }
 
-/* your code goes here */
+function startBoxAnimation() {
+   for (var num = 1; num <= 5; num++) {
+      (function (boxNumber) {
+         window.setTimeout(function () {
+            var box = document.getElementById('div' + boxNumber);
+            if (box) {
+               box.style.opacity = '1';
+               box.style.transform = 'translateX(0)';
+            }
+         }, boxNumber * 250);
+      }(num));
+   }
+}
